@@ -11,9 +11,12 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(EmployeeDepartmentHistoryRepository_.class)
 class EmployeeDepartmentHistoryRepository_IT
-        extends _Repository_IT<EmployeeDepartmentHistoryRepository, EmployeeDepartmentHistory, EmployeeDepartmentHistoryId> {
+        extends
+        _Repository_IT<EmployeeDepartmentHistoryRepository, EmployeeDepartmentHistory,
+                EmployeeDepartmentHistoryId> {
 
     EmployeeDepartmentHistoryRepository_IT() {
-        super(EmployeeDepartmentHistoryRepository.class, EmployeeDepartmentHistory.class, EmployeeDepartmentHistoryId.class);
+        super(EmployeeDepartmentHistoryRepository.class, EmployeeDepartmentHistory.class,
+              EmployeeDepartmentHistoryId.class);
     }
 }

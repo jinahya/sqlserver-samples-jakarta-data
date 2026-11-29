@@ -10,9 +10,12 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(StateProvinceCountryRegionViewRepository_.class)
 class StateProvinceCountryRegionViewRepository_IT
-        extends _Repository_IT<StateProvinceCountryRegionViewRepository, StateProvinceCountryRegionView, Integer> {
+        extends
+        _Repository_IT<StateProvinceCountryRegionViewRepository, StateProvinceCountryRegionView,
+                Integer> {
 
     StateProvinceCountryRegionViewRepository_IT() {
-        super(StateProvinceCountryRegionViewRepository.class, StateProvinceCountryRegionView.class, Integer.class);
+        super(StateProvinceCountryRegionViewRepository.class, StateProvinceCountryRegionView.class,
+              Integer.class);
     }
 }

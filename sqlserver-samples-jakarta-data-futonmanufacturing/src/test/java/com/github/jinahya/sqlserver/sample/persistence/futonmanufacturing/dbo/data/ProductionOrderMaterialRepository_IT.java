@@ -10,9 +10,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(ProductionOrderMaterialRepository_.class)
 class ProductionOrderMaterialRepository_IT
-        extends _Repository_IT<ProductionOrderMaterialRepository, ProductionOrderMaterial, Integer> {
+        extends
+        _Repository_IT<ProductionOrderMaterialRepository, ProductionOrderMaterial, Integer> {
 
     ProductionOrderMaterialRepository_IT() {
-        super(ProductionOrderMaterialRepository.class, ProductionOrderMaterial.class, Integer.class);
+        super(ProductionOrderMaterialRepository.class, ProductionOrderMaterial.class,
+              Integer.class);
     }
 }

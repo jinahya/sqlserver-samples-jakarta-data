@@ -10,9 +10,12 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(SalesCustomerLifetimeValueViewRepository_.class)
 class SalesCustomerLifetimeValueViewRepository_IT
-        extends _Repository_IT<SalesCustomerLifetimeValueViewRepository, SalesCustomerLifetimeValueView, Integer> {
+        extends
+        _Repository_IT<SalesCustomerLifetimeValueViewRepository, SalesCustomerLifetimeValueView,
+                Integer> {
 
     SalesCustomerLifetimeValueViewRepository_IT() {
-        super(SalesCustomerLifetimeValueViewRepository.class, SalesCustomerLifetimeValueView.class, Integer.class);
+        super(SalesCustomerLifetimeValueViewRepository.class, SalesCustomerLifetimeValueView.class,
+              Integer.class);
     }
 }

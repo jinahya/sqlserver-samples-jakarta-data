@@ -9,11 +9,12 @@ import jakarta.persistence.Persistence;
 import org.jboss.weld.junit5.auto.AddBeanClasses;
 
 /**
- * The base of the integration tests of a repository, on the {@value #PERSISTENCE_UNIT_NAME} unit: the
- * {@code FutonManufacturing} database of the SQL Server upstream's {@code _compose.sh} brings up on {@code localhost:1433}.
+ * The base of the integration tests of a repository, on the {@value #PERSISTENCE_UNIT_NAME} unit:
+ * the {@code FutonManufacturing} database of the SQL Server upstream's {@code _compose.sh} brings
+ * up on {@code localhost:1433}.
  * <p>
- * The sample data is the fixture. A test reads the rows that are there, and anything it writes it does inside a
- * transaction it rolls back.
+ * The sample data is the fixture. A test reads the rows that are there, and anything it writes it
+ * does inside a transaction it rolls back.
  * <p>
  * Run with {@code -Pfailsafe}; see {@code _mvn_verify.sh}.
  *
@@ -31,10 +32,11 @@ public abstract class _Repository_IT<R extends _Repository<T, K>, T, K>
     public static final String PERSISTENCE_UNIT_NAME = "futonmanufacturing-it";
 
     /**
-     * Produces the factory of the {@value #PERSISTENCE_UNIT_NAME} unit, and closes it when the container shuts down.
+     * Produces the factory of the {@value #PERSISTENCE_UNIT_NAME} unit, and closes it when the
+     * container shuts down.
      * <p>
-     * {@code @Singleton}, not {@code @ApplicationScoped}: the generated class's {@code unwrap(SessionFactory.class)} on
-     * a client proxy throws {@code ClassCastException}.
+     * {@code @Singleton}, not {@code @ApplicationScoped}: the generated class's
+     * {@code unwrap(SessionFactory.class)} on a client proxy throws {@code ClassCastException}.
      */
     static class EntityManagerFactoryProducer {
 
@@ -44,12 +46,14 @@ public abstract class _Repository_IT<R extends _Repository<T, K>, T, K>
             return Persistence.createEntityManagerFactory(PERSISTENCE_UNIT_NAME);
         }
 
-        void disposeEntityManagerFactory(@Disposes final EntityManagerFactory entityManagerFactory) {
+        void disposeEntityManagerFactory(
+                @Disposes final EntityManagerFactory entityManagerFactory) {
             entityManagerFactory.close();
         }
     }
 
     // -----------------------------------------------------------------------------------------------------------------
+
     /**
      * Creates a new instance for the specified repository and its types.
      *
@@ -57,7 +61,8 @@ public abstract class _Repository_IT<R extends _Repository<T, K>, T, K>
      * @param entityClass     the entity of the repository.
      * @param keyClass        the type of the entity's id.
      */
-    protected _Repository_IT(final Class<R> repositoryClass, final Class<T> entityClass, final Class<K> keyClass) {
+    protected _Repository_IT(final Class<R> repositoryClass, final Class<T> entityClass,
+                             final Class<K> keyClass) {
         super(repositoryClass, entityClass, keyClass);
     }
 }

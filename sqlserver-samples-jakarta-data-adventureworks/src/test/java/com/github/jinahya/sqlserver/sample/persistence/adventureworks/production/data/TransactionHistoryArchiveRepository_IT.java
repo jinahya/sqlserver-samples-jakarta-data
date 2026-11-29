@@ -10,9 +10,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(TransactionHistoryArchiveRepository_.class)
 class TransactionHistoryArchiveRepository_IT
-        extends _Repository_IT<TransactionHistoryArchiveRepository, TransactionHistoryArchive, Integer> {
+        extends
+        _Repository_IT<TransactionHistoryArchiveRepository, TransactionHistoryArchive, Integer> {
 
     TransactionHistoryArchiveRepository_IT() {
-        super(TransactionHistoryArchiveRepository.class, TransactionHistoryArchive.class, Integer.class);
+        super(TransactionHistoryArchiveRepository.class, TransactionHistoryArchive.class,
+              Integer.class);
     }
 }

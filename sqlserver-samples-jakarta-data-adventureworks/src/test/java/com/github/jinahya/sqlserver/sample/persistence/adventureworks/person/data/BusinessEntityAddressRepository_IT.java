@@ -11,9 +11,12 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(BusinessEntityAddressRepository_.class)
 class BusinessEntityAddressRepository_IT
-        extends _Repository_IT<BusinessEntityAddressRepository, BusinessEntityAddress, BusinessEntityAddressId> {
+        extends
+        _Repository_IT<BusinessEntityAddressRepository, BusinessEntityAddress,
+                BusinessEntityAddressId> {
 
     BusinessEntityAddressRepository_IT() {
-        super(BusinessEntityAddressRepository.class, BusinessEntityAddress.class, BusinessEntityAddressId.class);
+        super(BusinessEntityAddressRepository.class, BusinessEntityAddress.class,
+              BusinessEntityAddressId.class);
     }
 }

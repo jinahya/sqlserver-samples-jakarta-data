@@ -10,9 +10,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(VendorWithAddressesViewRepository_.class)
 class VendorWithAddressesViewRepository_IT
-        extends _Repository_IT<VendorWithAddressesViewRepository, VendorWithAddressesView, Integer> {
+        extends
+        _Repository_IT<VendorWithAddressesViewRepository, VendorWithAddressesView, Integer> {
 
     VendorWithAddressesViewRepository_IT() {
-        super(VendorWithAddressesViewRepository.class, VendorWithAddressesView.class, Integer.class);
+        super(VendorWithAddressesViewRepository.class, VendorWithAddressesView.class,
+              Integer.class);
     }
 }

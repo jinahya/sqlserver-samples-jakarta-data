@@ -10,9 +10,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(SalesReturnsAnalysisViewRepository_.class)
 class SalesReturnsAnalysisViewRepository_IT
-        extends _Repository_IT<SalesReturnsAnalysisViewRepository, SalesReturnsAnalysisView, Integer> {
+        extends
+        _Repository_IT<SalesReturnsAnalysisViewRepository, SalesReturnsAnalysisView, Integer> {
 
     SalesReturnsAnalysisViewRepository_IT() {
-        super(SalesReturnsAnalysisViewRepository.class, SalesReturnsAnalysisView.class, Integer.class);
+        super(SalesReturnsAnalysisViewRepository.class, SalesReturnsAnalysisView.class,
+              Integer.class);
     }
 }

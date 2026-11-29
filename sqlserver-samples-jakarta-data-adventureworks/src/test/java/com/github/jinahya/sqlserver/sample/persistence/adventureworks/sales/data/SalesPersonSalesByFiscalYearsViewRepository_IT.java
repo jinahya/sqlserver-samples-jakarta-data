@@ -10,9 +10,12 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(SalesPersonSalesByFiscalYearsViewRepository_.class)
 class SalesPersonSalesByFiscalYearsViewRepository_IT
-        extends _Repository_IT<SalesPersonSalesByFiscalYearsViewRepository, SalesPersonSalesByFiscalYearsView, Integer> {
+        extends
+        _Repository_IT<SalesPersonSalesByFiscalYearsViewRepository,
+                SalesPersonSalesByFiscalYearsView, Integer> {
 
     SalesPersonSalesByFiscalYearsViewRepository_IT() {
-        super(SalesPersonSalesByFiscalYearsViewRepository.class, SalesPersonSalesByFiscalYearsView.class, Integer.class);
+        super(SalesPersonSalesByFiscalYearsViewRepository.class,
+              SalesPersonSalesByFiscalYearsView.class, Integer.class);
     }
 }

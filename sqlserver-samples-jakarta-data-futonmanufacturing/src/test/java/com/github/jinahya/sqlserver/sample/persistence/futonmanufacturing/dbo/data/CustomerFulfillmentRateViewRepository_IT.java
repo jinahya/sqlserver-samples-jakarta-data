@@ -10,9 +10,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(CustomerFulfillmentRateViewRepository_.class)
 class CustomerFulfillmentRateViewRepository_IT
-        extends _Repository_IT<CustomerFulfillmentRateViewRepository, CustomerFulfillmentRateView, String> {
+        extends
+        _Repository_IT<CustomerFulfillmentRateViewRepository, CustomerFulfillmentRateView, String> {
 
     CustomerFulfillmentRateViewRepository_IT() {
-        super(CustomerFulfillmentRateViewRepository.class, CustomerFulfillmentRateView.class, String.class);
+        super(CustomerFulfillmentRateViewRepository.class, CustomerFulfillmentRateView.class,
+              String.class);
     }
 }

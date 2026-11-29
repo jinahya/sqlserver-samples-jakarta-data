@@ -11,9 +11,12 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(ProductListPriceHistoryRepository_.class)
 class ProductListPriceHistoryRepository_IT
-        extends _Repository_IT<ProductListPriceHistoryRepository, ProductListPriceHistory, ProductListPriceHistoryId> {
+        extends
+        _Repository_IT<ProductListPriceHistoryRepository, ProductListPriceHistory,
+                ProductListPriceHistoryId> {
 
     ProductListPriceHistoryRepository_IT() {
-        super(ProductListPriceHistoryRepository.class, ProductListPriceHistory.class, ProductListPriceHistoryId.class);
+        super(ProductListPriceHistoryRepository.class, ProductListPriceHistory.class,
+              ProductListPriceHistoryId.class);
     }
 }

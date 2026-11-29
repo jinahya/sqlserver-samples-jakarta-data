@@ -11,9 +11,12 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(CountryRegionCurrencyRepository_.class)
 class CountryRegionCurrencyRepository_IT
-        extends _Repository_IT<CountryRegionCurrencyRepository, CountryRegionCurrency, CountryRegionCurrencyId> {
+        extends
+        _Repository_IT<CountryRegionCurrencyRepository, CountryRegionCurrency,
+                CountryRegionCurrencyId> {
 
     CountryRegionCurrencyRepository_IT() {
-        super(CountryRegionCurrencyRepository.class, CountryRegionCurrency.class, CountryRegionCurrencyId.class);
+        super(CountryRegionCurrencyRepository.class, CountryRegionCurrency.class,
+              CountryRegionCurrencyId.class);
     }
 }

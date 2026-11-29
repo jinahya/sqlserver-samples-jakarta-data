@@ -11,7 +11,9 @@ import jakarta.data.repository.Repository;
  */
 @Repository
 public interface ProductModelProductDescriptionCultureRepository
-        extends _Repository<ProductModelProductDescriptionCulture, ProductModelProductDescriptionCultureId>,
-                CrudRepository<ProductModelProductDescriptionCulture, ProductModelProductDescriptionCultureId> {
+        extends
+        _Repository<ProductModelProductDescriptionCulture, ProductModelProductDescriptionCultureId>,
+        CrudRepository<ProductModelProductDescriptionCulture,
+                ProductModelProductDescriptionCultureId> {
 
 }

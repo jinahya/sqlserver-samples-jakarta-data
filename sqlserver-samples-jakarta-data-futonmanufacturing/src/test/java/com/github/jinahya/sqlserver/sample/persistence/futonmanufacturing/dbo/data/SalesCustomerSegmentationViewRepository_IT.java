@@ -10,9 +10,12 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(SalesCustomerSegmentationViewRepository_.class)
 class SalesCustomerSegmentationViewRepository_IT
-        extends _Repository_IT<SalesCustomerSegmentationViewRepository, SalesCustomerSegmentationView, Integer> {
+        extends
+        _Repository_IT<SalesCustomerSegmentationViewRepository, SalesCustomerSegmentationView,
+                Integer> {
 
     SalesCustomerSegmentationViewRepository_IT() {
-        super(SalesCustomerSegmentationViewRepository.class, SalesCustomerSegmentationView.class, Integer.class);
+        super(SalesCustomerSegmentationViewRepository.class, SalesCustomerSegmentationView.class,
+              Integer.class);
     }
 }

@@ -11,9 +11,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(PurchaseOrderDetailRepository_.class)
 class PurchaseOrderDetailRepository_IT
-        extends _Repository_IT<PurchaseOrderDetailRepository, PurchaseOrderDetail, PurchaseOrderDetailId> {
+        extends
+        _Repository_IT<PurchaseOrderDetailRepository, PurchaseOrderDetail, PurchaseOrderDetailId> {
 
     PurchaseOrderDetailRepository_IT() {
-        super(PurchaseOrderDetailRepository.class, PurchaseOrderDetail.class, PurchaseOrderDetailId.class);
+        super(PurchaseOrderDetailRepository.class, PurchaseOrderDetail.class,
+              PurchaseOrderDetailId.class);
     }
 }

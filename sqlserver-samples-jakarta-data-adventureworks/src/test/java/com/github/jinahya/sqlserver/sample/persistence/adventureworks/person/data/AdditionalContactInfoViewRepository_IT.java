@@ -10,9 +10,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(AdditionalContactInfoViewRepository_.class)
 class AdditionalContactInfoViewRepository_IT
-        extends _Repository_IT<AdditionalContactInfoViewRepository, AdditionalContactInfoView, Integer> {
+        extends
+        _Repository_IT<AdditionalContactInfoViewRepository, AdditionalContactInfoView, Integer> {
 
     AdditionalContactInfoViewRepository_IT() {
-        super(AdditionalContactInfoViewRepository.class, AdditionalContactInfoView.class, Integer.class);
+        super(AdditionalContactInfoViewRepository.class, AdditionalContactInfoView.class,
+              Integer.class);
     }
 }
