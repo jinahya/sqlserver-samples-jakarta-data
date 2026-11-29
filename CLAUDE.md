@@ -58,7 +58,7 @@ simple name in two schemas (`sales.Customer` and `website.Customer`, ...), whose
 
 ## Upstream, and the entities
 
-The upstream checkout `../../sqlserver-samples-persistence` publishes, at `0.0.1-SNAPSHOT`, one jar per database of
+The upstream checkout `../../projects/sqlserver-samples-persistence` publishes, at `0.0.1-SNAPSHOT`, one jar per database of
 **mapped superclasses (`<db>.mapped.<schema>.Mapped*`), their `<Entity>Id` id classes, their generated static
 metamodel, and their attribute converters**, with the `geography` and `hierarchyid` converters in the shared
 `sqlserver-samples-persistence-common` jar. They exist **only in the local `~/.m2`**: after any change upstream, run
@@ -84,7 +84,7 @@ upstream's lists.
   own.
 - The version properties in `pom.xml` (Hibernate ORM `7.4.15.Final`, `mssql-jdbc` `13.6.2.jre11`, Hibernate Validator,
   JUnit, AssertJ, ...) deliberately mirror upstream's. Change them in step with upstream, not independently.
-- Read `../../sqlserver-samples-persistence/README.md` before touching anything about the mappings.
+- Read `../../projects/sqlserver-samples-persistence/README.md` before touching anything about the mappings.
 
 ## Build
 
@@ -105,7 +105,7 @@ that stops the ITs. Both plugins stop after the first failing class (`tests.skip
 fails the build on dependency non-convergence, a JDK below 25, and a `-P` naming a profile that does not exist.
 
 **The integration tests need the SQL Server container upstream owns**: run
-`../../sqlserver-samples-persistence/_compose.sh` (Ctrl-C takes it down with its data). It serves the three
+`../../projects/sqlserver-samples-persistence/_compose.sh` (Ctrl-C takes it down with its data). It serves the three
 databases on `localhost:1433`, `sa` / `Passw0rd!`. Each module's `<db>-it` unit connects there with
 `hbm2ddl.auto=none`: the sample data is the fixture the ITs read, and nothing may touch the schema or leave rows
 behind.
